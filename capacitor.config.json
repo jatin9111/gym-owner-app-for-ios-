@@ -1,0 +1,12 @@
+{
+  "appId": "com.mygym.ownerdashboard.ios",
+  "appName": "Gym Owner",
+  "webDir": "dist",
+  "ios": {
+    "contentInset": "automatic",
+    "backgroundColor": "#0a0f14"
+  },
+  "server": {
+    "iosScheme": "https"
+  }
+}
